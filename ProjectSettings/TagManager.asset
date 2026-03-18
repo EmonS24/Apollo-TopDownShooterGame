@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - New tag
+  - Players
+  - Enemy
+  - Props
+  - Audio
+  - Obs
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - Player
+  - Props
+  - Enemy
+  - StopEnemy
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Ground
+    uniqueID: 2993972575
+    locked: 0
+  - name: Props
+    uniqueID: 691711413
+    locked: 0
+  - name: Obs
+    uniqueID: 2347189735
+    locked: 0
+  - name: Player
+    uniqueID: 3542912563
+    locked: 0
